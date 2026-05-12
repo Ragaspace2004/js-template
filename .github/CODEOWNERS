@@ -1,0 +1,21 @@
+# JavaScript/TypeScript Project Code Owners
+
+# Global ownership
+* @your-team
+
+# DevSecOps & CI/CD
+/.github/ @devops-team
+/.pre-commit-config.yaml @devops-team
+/.gitleaks.toml @security-team
+
+# JavaScript/TypeScript configuration
+*.js @frontend-team
+*.jsx @frontend-team
+*.ts @frontend-team
+*.tsx @frontend-team
+package*.json @frontend-team
+.eslintrc.json @frontend-team
+
+# Tests
+/tests/ @qa-team @frontend-team
+/__tests__/ @qa-team @frontend-team
